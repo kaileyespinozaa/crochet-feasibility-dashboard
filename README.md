@@ -20,5 +20,5 @@ An interactive Excel Dashboard consolidates production, engagenment, and iterati
 
 #### Repository Structure 
 - `images/` - Dashboard screenshot for preview
-- `excel/` — [Crochet_Analytics.xlsx](https://github.com/kaileyespinozaa/crochet-feasibility-dashboard/raw/refs/heads/main/Excel/Crochet_Analytics.xlsx)
+- `excel/` — [Crochet_Analytics.xlsx](https://github.com/kaileyespinozaa/crochet-feasibility-dashboard/raw/refs/heads/main/excel/Crochet_Analytics.xlsx)
 
