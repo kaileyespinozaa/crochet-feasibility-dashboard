@@ -2,13 +2,10 @@
 This project examines the financial feasibility of crochet-based apparel as a **non-mechanizable production process** using data visualization and exploratory analysis.
 An interactive Excel Dashboard consolidates production, engagenment, and iteration variables into a single analytical view. 
 
-## Process & Design Portfolio (Adobe):
-[Adobe Portfolio](https://kaileyespinozaa.myportfolio.com)
-
 ## Dashboard Preview
 
-![Dashboard overview](images/dashboard_overview.png)
-![Dashboard detail](images/dashboard_detail.png)
+![Dashboard overview](images/crochetfeasdash1.png)
+![Dashboard detail](images/crochetfeasdash2.png)
 
 ## What the dashboard examines 
 - Labor time and design complexity across garment categories.
@@ -16,7 +13,12 @@ An interactive Excel Dashboard consolidates production, engagenment, and iterati
 - Labor-material cost shares.
 - Engagement patterns relative to production effort.
 
-## Repository Structure 
+### Selected Works
+![SW1](images/crochetinq1.png)
+![SW2](images/crochetinq2.png)
+
+
+#### Repository Structure 
 - `images/` - Dashboard screenshot for preview
-- `excel/` — [Crochet_Analytics.xlsx](https://github.com/user-attachments/files/24303733/Crochet_Analytics.xlsx)
+- `excel/` — [Crochet_Analytics.xlsx]
 
