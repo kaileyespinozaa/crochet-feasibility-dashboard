@@ -1,4 +1,4 @@
-# I Hate Monetizing My Art: A Crochet Feasibility & Creative Analysis
+# I Hate Monetizing My Hobbies: A Crochet Feasibility & Creative Analysis
 This project examines the financial feasibility of crochet-based apparel as a **non-mechanizable production process** using data visualization and exploratory analysis.
 An interactive Excel Dashboard consolidates production, engagenment, and iteration variables into a single analytical view. 
 
